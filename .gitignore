@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Compiled MPI binaries
+src/q1/1a
+src/q1/1b1
+src/q1/1b2
+src/q1/1c
+src/q2/2a
+src/q2/2b
+src/q2/2c
+*.o
+*.out
+
+# Assignment prompt & OS artifacts
+PDC_Assignment 5.docx
+.DS_Store

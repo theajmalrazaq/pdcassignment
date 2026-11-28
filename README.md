@@ -1,7 +1,7 @@
-# PDC Assignment 4: Message-Passing and Parallel Performance Analyzer
+# PDC Assignment 5: Message-Passing and Parallel Performance Analyzer
 
 ## Overview
-Code and benchmark results for PDC Assignment 4 (Chapter 6: Programming Using the Message-Passing Paradigm).
+Code and benchmark results for PDC Assignment 5 (Chapter 6: Programming Using the Message-Passing Paradigm).
 
 - Question 1 (`src/q1/`): Point-to-point message chain (`1a.c`), deadlock-safe blocking ring (`1b1.c`), non-blocking ring with `MPI_Isend`/`MPI_Irecv`/`MPI_Waitall` (`1b2.c`), and deadlock-free all-to-all exchange (`1c.c`).
 - Question 2 (`src/q2/`): Collective MPI operations, including parallel array sum with `MPI_Scatter` and `MPI_Reduce` (`2a.c`), distributed prime counter with `MPI_Bcast` and `MPI_Gather` (`2b.c`), and matrix-vector multiplication with `MPI_Bcast`, `MPI_Scatter`, and `MPI_Gather` (`2c.c`).

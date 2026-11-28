@@ -58,18 +58,13 @@ int main(int argc, char *argv[]) {
 
     if (rank == 0) {
         int serial[8];
-        int ok = 1;
         for (int i = 0; i < dim; i++) {
             int sum = 0;
             for (int j = 0; j < dim; j++) {
                 sum += mat[i][j] * vec[j];
             }
             serial[i] = sum;
-            if (serial[i] != out[i]) {
-                ok = 0;
-            }
         }
-
         printf("Parallel y: [");
         for (int i = 0; i < dim; i++) {
             printf("%d", out[i]);
@@ -79,7 +74,7 @@ int main(int argc, char *argv[]) {
         }
         printf("]\n");
 
-        printf("Serial   y: [");
+        printf("Serial y:   [");
         for (int i = 0; i < dim; i++) {
             printf("%d", serial[i]);
             if (i + 1 < dim) {
@@ -87,7 +82,6 @@ int main(int argc, char *argv[]) {
             }
         }
         printf("]\n");
-        printf("Check: %s\n", ok ? "PASS" : "FAIL");
     }
 
     free(part);

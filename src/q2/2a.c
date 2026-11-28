@@ -54,9 +54,9 @@ int main(int argc, char *argv[]) {
 
     if (rank == 0) {
         long long expected = total * (total + 1) / 2;
-        printf("p = %d, sum = %lld, expected = %lld (%s)\n",
+        printf("p=%d sum=%lld expected=%lld %s\n",
                size, globalsum, expected, (globalsum == expected) ? "PASS" : "FAIL");
-        printf("Time: %.6f s\n", elapsed);
+        printf("time: %.6f s\n", elapsed);
         free(arr);
     }
 

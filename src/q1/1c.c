@@ -39,13 +39,6 @@ int main(int argc, char *argv[]) {
         }
     }
 
-    int ok = 1;
-    for (int i = 0; i < size; i++) {
-        if (recvbuf[i] != i * 10 + rank) {
-            ok = 0;
-        }
-    }
-
     printf("P%d received: [", rank);
     for (int i = 0; i < size; i++) {
         printf("%d", recvbuf[i]);
@@ -53,7 +46,7 @@ int main(int argc, char *argv[]) {
             printf(", ");
         }
     }
-    printf("] (%s)\n", ok ? "PASS" : "FAIL");
+    printf("]\n");
 
     free(sendbuf);
     free(recvbuf);

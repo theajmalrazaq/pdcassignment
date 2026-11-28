@@ -132,24 +132,20 @@ def save(records, metpath):
 
 def display(records):
     header = (
-        f"{'n':>11} | {'p':>2} | {'T_S (s)':>9} | {'T_P (s)':>9} | "
-        f"{'Speedup':>8} | {'Eff (E)':>8} | {'Cost (C)':>9} | "
-        f"{'T_o (s)':>9} | {'f (Amdahl)':>10}"
+        f"{'n':>11}  {'p':>2}  {'T_S(s)':>9}  {'T_P(s)':>9}  "
+        f"{'Speedup':>8}  {'Eff(E)':>8}  {'Cost(C)':>9}  "
+        f"{'T_o(s)':>9}  {'f(Amdahl)':>10}"
     )
-    sep = "-" * len(header)
     print("\nResults (median of 5 runs)")
-    print(sep)
     print(header)
-    print(sep)
     for r in records:
         print(
-            f"{r['n']:>11,d} | {r['p']:>2d} | "
-            f"{r['T_S']:>9.5f} | {r['T_P']:>9.5f} | "
-            f"{r['speedup']:>8.3f} | {r['efficiency']:>8.3f} | "
-            f"{r['cost']:>9.5f} | {r['overhead']:>9.5f} | "
+            f"{r['n']:>11,d}  {r['p']:>2d}  "
+            f"{r['T_S']:>9.5f}  {r['T_P']:>9.5f}  "
+            f"{r['speedup']:>8.3f}  {r['efficiency']:>8.3f}  "
+            f"{r['cost']:>9.5f}  {r['overhead']:>9.5f}  "
             f"{r['serial_fraction']:>10.4f}"
         )
-    print(sep)
 
 
 def isoefficiency(records, target):
